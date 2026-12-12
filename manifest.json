@@ -1,15 +1,17 @@
 {
   "name": "StudyTimer — Deep Focus",
   "short_name": "StudyTimer",
+  "description": "Offline Deep Focus Study Timer & Productivity Tracker",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "./Students app.jpg",
+      "src": "https://cdn-icons-png.flaticon.com/512/2972/2972531.png",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
